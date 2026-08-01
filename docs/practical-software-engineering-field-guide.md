@@ -1,0 +1,1 @@
+/home/akhilesh/software-engineering/obisidan vault/better-docs-coz-bad-docs-are-worse-then-no-docs-13-apr-2026/00-vault/software-engineering-or-programming/practical-software-engineering-field-guide.md
